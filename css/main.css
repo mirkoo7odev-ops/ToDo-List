@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+body {
+    @apply bg-gray-200;
+}
+
+header {
+    @apply bg-white border-b border-gray-200;
+}
+
+header h1 {
+    @apply font-bold tracking-wide;
+}
+
+.select {
+    @apply bg-slate-900 text-slate-200 border-slate-700;
+}
+
+.select:focus {
+    @apply outline-none border-indigo-400;
+}
+
+.btn {
+    @apply bg-indigo-500 text-white py-3 px-6 rounded-2xl border-0 cursor-pointer transition duration-200;
+}
+
+.btn:hover {
+    @apply bg-indigo-400 -translate-y-0.5;
+}
+
+.list > div {
+    @apply transition duration-300;
+}
+
+.list > div:hover {
+    @apply -translate-y-2 shadow-2xl shadow-indigo-500/40;
+}
+
+.list img {
+    @apply object-cover;
+}
+
+.list li {
+    @apply text-slate-500 text-sm;
+}

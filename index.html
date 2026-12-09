@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movies</title>
+    <link rel="stylesheet" href="./css/output.css" />
+  </head>
+
+  <body class="bg-gray-200 text-black">
+    <header class="bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="py-5 flex items-center justify-between">
+          <h1 class="text-4xl text-black">Movies</h1>
+          <p class="text-black text-xl">
+            Movies count: <span class="result"></span>
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <div class="max-w-7xl mx-auto">
+        <div class="py-10">
+          <form class="form w-xl flex items-center gap-4">
+            <select
+              class="select w-full border border-gray-600 rounded-2xl p-3"
+            ></select>
+            <button class="btn" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="max-w-7xl mx-auto">
+        <div class="py-5">
+          <div class="save-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="max-w-7xl mx-auto">
+        <div class="py-10">
+          <div class="list grid grid-cols-4 gap-8"></div>
+        </div>
+      </div>
+    </section>
+
+    <script src="./js/movies.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>
